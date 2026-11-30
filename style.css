@@ -1,0 +1,310 @@
+/* General Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f5f0;
+    color: #333333;
+}
+
+/* Header */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 25px 60px;
+
+    background-color: white;
+}
+
+/* Logo */
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #514336;
+}
+
+/* Navigation */
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333333;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+/*Navigation Hover */
+
+nav a:hover {
+    color: #17b5b1;
+}
+
+/*Hero section */
+
+.hero {
+    min-height: 500px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    padding: 60px 20px;
+
+    background: linear-gradient(to right,
+            #e8d9c8,
+            #f8f3ed);
+}
+
+/* Hero Content */
+
+.hero-content {
+    max-width: 700px;
+}
+
+/* subtitle */
+
+.subtitle {
+    font-size: 13px;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+/* Main heading */
+
+.hero h1 {
+    font-size: 55px;
+    color: #514336;
+    margin-bottom: 20px;
+}
+
+/* Deseription */
+
+.description {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+/* Button */
+
+.shop-button {
+    display: inline-block;
+
+    padding: 15px 35px;
+
+    background-color: #514336;
+    color: whie;
+
+    text-decoration: none;
+    border-radius: 3px;
+
+    transition: 0.3s;
+}
+
+/* Button hover */
+
+.shop-button:hover {
+    background-color: #8b735e;
+}
+
+/* Respnsive design */
+
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: coloumn;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .description {
+        font-size: 16px;
+    }
+
+}
+
+/* Stats section */
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+    padding: 50px 20px;
+
+    background-color: #ffffff;
+    text-align: center;
+}
+
+.stat-item h2 {
+    font-size: 35px;
+    color: #8b735e;
+
+    margin-bottom: 10px;
+}
+
+.stat-item p {
+    font-size: 15px;
+    color: #555555;
+}
+
+/* Testimonial Sectoion */
+
+.testimonial {
+    text-align: center;
+
+    padding: 60px 20px;
+
+    background-color: #e9dfd2;
+}
+
+.quote {
+    font-size: 22px;
+    font-style: italic;
+
+    margin-bottom: 20px;
+}
+
+.testimonial h3 {
+    font-size: 16px;
+    color: #766454;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+
+    .stats {
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+
+    .stat-item {
+        width: 40%;
+    }
+
+    .quote {
+        font-size: 18px;
+    }
+
+}
+
+/* Collection Section */
+
+.collection {
+    Padding: 70px 40px;
+    text-align: center;
+    background-color: #f8f5f0;
+}
+
+.collection h2 {
+    font-size: 35px;
+    color: #514336;
+    margin-bottom: 15px;
+}
+
+.collection-intro {
+    font-size: 16px;
+    margin-bottom: 40px;
+}
+
+/* Cards container */
+
+.collection -container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* collection Card */
+
+.collection-card {
+    width: 300px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+/*Card Image */
+
+.collection-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+/* Card Heading */
+
+.collection-card h3 {
+    font-size: 23px;
+    margin: 20px 0 10px;
+    color: #514336;
+}
+
+/* Card Deserption */
+
+.collection-card p {
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* Card Link */
+
+.collection-card a {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #514336;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 3px;
+}
+
+/* Hover Effect */
+
+.collection-card:hover {
+    transform: tranlateY(-5px);
+}
+
+/* Responsive */
+
+@media (max-width:600px) {
+
+    .collection {
+        padding: 40px 20px;
+}
+
+    .collection-card {
+        width: 100%;
+        max-width: 400px;
+    }
+    
+}
