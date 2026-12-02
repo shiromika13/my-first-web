@@ -1,5 +1,5 @@
-/* General Styling */
 
+/* GENERAL SETTINGS */
 * {
     margin: 0;
     padding: 0;
@@ -8,303 +8,596 @@
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #f8f5f0;
-    color: #333333;
+    color: #39352f;
+    background-color: white;
+    line-height: 1.6;
 }
 
-/* Header */
+html {
+    scroll-behavior: smooth;
+}
 
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+}
+
+/* 1. HEADER */
 header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-
-    padding: 25px 60px;
-
-    background-color: white;
+    padding: 20px 5%;
+    border-bottom: 1px solid #eeeeee;
 }
-
-/* Logo */
 
 .logo {
-    font-size: 28px;
-    font-weight: bold;
-    color: #514336;
+    display: flex;
+    align-items: center;
+    gap: 10px;
 }
 
-/* Navigation */
+.logo h2 {
+    background-color: #f28b3d;
+    color: white;
+    padding: 10px;
+}
+
+.logo p {
+    font-size: 11px;
+    font-weight: bold;
+}
 
 nav {
     display: flex;
-    gap: 30px;
+    gap: 20px;
 }
 
 nav a {
-    text-decoration: none;
-    color: #333333;
-    font-size: 16px;
-    transition: 0.3s;
+    font-size: 12px;
+    text-transform: uppercase;
 }
-
-/*Navigation Hover */
 
 nav a:hover {
-    color: #17b5b1;
+    color: #f28b3d;
 }
 
-/*Hero section */
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
 
+.header-right button {
+    background: white;
+    border: 1px solid #f28b3d;
+    color: #f28b3d;
+    padding: 8px 15px;
+    border-radius: 20px;
+}
+
+/* PAGE TITLE */
+#home {
+    padding: 40px 5%;
+}
+
+#home h1 {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    font-weight: normal;
+}
+
+#home h1 span {
+    color: #f28b3d;
+}
+
+/* 2. HERO SECTION */
 .hero {
-    min-height: 500px;
-
     display: flex;
-    justify-content: center;
     align-items: center;
-
-    text-align: center;
-
-    padding: 60px 20px;
-
-    background: linear-gradient(to right,
-            #e8d9c8,
-            #f8f3ed);
+    justify-content: space-between;
+    padding: 50px 7%;
+    background: linear-gradient(
+        120deg,
+        #f1eee8,
+        #e9f0ec
+    );
+    gap: 30px;
 }
 
-/* Hero Content */
-
-.hero-content {
-    max-width: 700px;
+.hero-text {
+    width: 50%;
 }
 
-/* subtitle */
-
-.subtitle {
-    font-size: 13px;
-    letter-spacing: 4px;
-    margin-bottom: 20px;
+.hero-text h4 {
+    color: #f28b3d;
+    margin: 20px 0;
+    font-size: 12px;
 }
 
-/* Main heading */
-
-.hero h1 {
-    font-size: 55px;
-    color: #514336;
-    margin-bottom: 20px;
-}
-
-/* Deseription */
-
-.description {
-    font-size: 18px;
-    line-height: 1.8;
-    margin-bottom: 30px;
-}
-
-/* Button */
-
-.shop-button {
-    display: inline-block;
-
-    padding: 15px 35px;
-
-    background-color: #514336;
-    color: whie;
-
-    text-decoration: none;
-    border-radius: 3px;
-
-    transition: 0.3s;
-}
-
-/* Button hover */
-
-.shop-button:hover {
-    background-color: #8b735e;
-}
-
-/* Respnsive design */
-
-@media (max-width: 600px) {
-
-    header {
-        flex-direction: coloumn;
-        gap: 20px;
-        padding: 20px;
-    }
-
-    nav {
-        gap: 15px;
-        flex-wrap: wrap;
-        justify-content: center;
-    }
-
-    .hero h1 {
-        font-size: 35px;
-    }
-
-    .description {
-        font-size: 16px;
-    }
-
-}
-
-/* Stats section */
-
-.stats {
-    display: flex;
-    justify-content: space-around;
-    align-items: center;
-
-    padding: 50px 20px;
-
-    background-color: #ffffff;
-    text-align: center;
-}
-
-.stat-item h2 {
-    font-size: 35px;
-    color: #8b735e;
-
-    margin-bottom: 10px;
-}
-
-.stat-item p {
-    font-size: 15px;
-    color: #555555;
-}
-
-/* Testimonial Sectoion */
-
-.testimonial {
-    text-align: center;
-
-    padding: 60px 20px;
-
-    background-color: #e9dfd2;
-}
-
-.quote {
-    font-size: 22px;
-    font-style: italic;
-
-    margin-bottom: 20px;
-}
-
-.testimonial h3 {
-    font-size: 16px;
-    color: #766454;
-}
-
-/* Responsive */
-
-@media (max-width: 600px) {
-
-    .stats {
-        flex-wrap: wrap;
-        gap: 30px;
-    }
-
-    .stat-item {
-        width: 40%;
-    }
-
-    .quote {
-        font-size: 18px;
-    }
-
-}
-
-/* Collection Section */
-
-.collection {
-    Padding: 70px 40px;
-    text-align: center;
-    background-color: #f8f5f0;
-}
-
-.collection h2 {
-    font-size: 35px;
-    color: #514336;
+.hero-text h2 {
+    font-family: Georgia, serif;
     margin-bottom: 15px;
 }
 
-.collection-intro {
-    font-size: 16px;
-    margin-bottom: 40px;
+.hero-text p {
+    margin-bottom: 15px;
+    color: #777777;
 }
 
-/* Cards container */
-
-.collection -container {
-    display: flex;
-    justify-content: center;
-    gap: 30px;
-    flex-wrap: wrap;
+.hero-text button {
+    background-color: #f28b3d;
+    color: white;
+    padding: 13px 25px;
+    margin-top: 15px;
 }
 
-/* collection Card */
-
-.collection-card {
-    width: 300px;
-    background-color: white;
-    padding: 20px;
-    border-radius: 8px;
-    transition: 0.3s;
+.hero-text button:hover {
+    background-color: #d96f27;
 }
 
-/*Card Image */
+.hero-image {
+    width: 50%;
+}
 
-.collection-card img {
+.hero-image img {
     width: 100%;
-    height: 250px;
+    height: 300px;
     object-fit: cover;
     border-radius: 5px;
 }
 
-/* Card Heading */
-
-.collection-card h3 {
-    font-size: 23px;
-    margin: 20px 0 10px;
-    color: #514336;
+/* 3. STATS AND TESTIMONIAL */
+.stats {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #faf9f6;
+    padding: 30px 5%;
 }
 
-/* Card Deserption */
+.stats h2 {
+    color: #f28b3d;
+    font-family: Georgia, serif;
+}
 
-.collection-card p {
-    font-size: 15px;
-    line-height: 1.6;
+.stats p {
+    font-size: 11px;
+    color: #888888;
+}
+
+.testimonial {
+    background-color: #f28b3d;
+    color: white;
+    padding: 25px;
+    width: 60%;
+}
+
+.testimonial p {
+    color: white;
+}
+
+/* 4. COLLECTIONS */
+.collections {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin: 50px 5%;
+}
+
+.collection-image,
+.small-rituals,
+.fresh-picks {
+    min-height: 250px;
+}
+
+.collection-image {
+    background-color: #eaf1ef;
+}
+
+.collection-image img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.small-rituals {
+    text-align: center;
+    background-color: #faf8f5;
+    padding: 30px 15px;
+}
+
+.small-rituals h3 {
+    color: #f28b3d;
+    font-size: 13px;
+}
+
+.small-rituals h2 {
+    font-family: Georgia, serif;
+    margin: 15px 0;
+}
+
+.small-rituals p {
+    color: #888888;
+}
+
+.products {
+    display: flex;
+    justify-content: space-around;
+    background-color: white;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.fresh-picks {
+    background-color: #f28b3d;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.fresh-picks img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-top: 10px;
+}
+
+/* 5. CRAFTED SLOWLY */
+.crafted {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 5%;
+    border-top: 1px solid #eeeeee;
+}
+
+.crafted-text {
+    width: 35%;
+}
+
+.crafted-text h2 {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.crafted-text p {
+    color: #888888;
+}
+
+.features {
+    display: flex;
+    gap: 15px;
+    width: 60%;
+}
+
+.feature {
+    flex: 1;
+    text-align: center;
+    border: 1px solid #eeeeee;
+    padding: 20px 10px;
+}
+
+.feature h3 {
+    font-size: 12px;
+}
+
+.feature h2 {
+    color: #f28b3d;
+    margin: 10px 0;
+}
+
+.feature p {
+    font-size: 11px;
+    color: #888888;
+}
+
+.feature:first-child {
+    border-color: #f28b3d;
+    box-shadow: 0 5px 15px #eeeeee;
+}
+
+/* 6. PRODUCT SECTION */
+.product-section {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 50px 5%;
+    background-color: #eaf1ef;
+    gap: 30px;
+}
+
+.product-image {
+    width: 50%;
+}
+
+.product-image img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.product-card {
+    background-color: white;
+    padding: 25px;
+    width: 40%;
+    box-shadow: 0 5px 20px #cccccc;
+}
+
+.product-card h4 {
+    color: #f28b3d;
+    font-size: 12px;
+}
+
+.product-card h2 {
+    font-family: Georgia, serif;
+    margin: 10px 0;
+}
+
+.product-card img {
+    width: 100%;
+    height: 130px;
+    object-fit: cover;
+    margin: 10px 0;
+}
+
+.product-card p {
+    color: #888888;
+    margin-bottom: 10px;
+}
+
+.product-card button {
+    padding: 10px 15px;
+    background-color: #f28b3d;
+    color: white;
+    margin: 5px;
+}
+
+.product-card button:hover {
+    background-color: #d96f27;
+}
+
+/* 7. JOURNAL SECTION */
+.journal {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin: 50px 5%;
+}
+
+.journal-left {
+    background-color: #f28b3d;
+    color: white;
+    padding: 30px;
+}
+
+.journal-left h2 {
+    font-family: Georgia, serif;
     margin-bottom: 20px;
 }
 
-/* Card Link */
+.journal-left p {
+    margin-bottom: 20px;
+}
 
-.collection-card a {
+.journal-left a {
     display: inline-block;
-    text-decoration: none;
-    background-color: #514336;
+    margin: 10px 10px 0 0;
+    text-decoration: underline;
+    font-size: 11px;
+}
+
+.journal-middle {
+    padding: 25px;
+}
+
+.journal-middle h4 {
+    color: #999999;
+    font-size: 11px;
+}
+
+.journal-middle h2 {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    margin: 15px 0;
+}
+
+.journal-middle p {
+    color: #888888;
+}
+
+.journal-middle ul {
+    padding-left: 20px;
+    margin-top: 10px;
+    color: #777777;
+}
+
+.shop-look {
+    background-color: #eaf1ef;
+    padding: 25px;
+}
+
+.shop-look h3 {
+    color: #f28b3d;
+}
+
+.shop-look img {
+    width: 100%;
+    height: 130px;
+    object-fit: cover;
+    margin: 15px 0;
+}
+
+.shop-look p {
+    text-align: right;
+    color: #f28b3d;
+    font-weight: bold;
+}
+
+/* 8. STUDIO AND NEWSLETTER */
+.studio {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding: 40px 5%;
+}
+
+.visit-studio {
+    width: 45%;
+}
+
+.visit-studio h2 {
+    font-family: Georgia, serif;
+    color: #f28b3d;
+    margin-bottom: 15px;
+}
+
+.visit-studio p {
+    margin-bottom: 15px;
+    color: #888888;
+}
+
+.visit-studio button {
+    background-color: #f28b3d;
     color: white;
     padding: 12px 20px;
-    border-radius: 3px;
 }
 
-/* Hover Effect */
-
-.collection-card:hover {
-    transform: tranlateY(-5px);
+.newsletter {
+    width: 55%;
+    padding: 30px;
+    background-color: #eaf1ef;
 }
 
-/* Responsive */
-
-@media (max-width:600px) {
-
-    .collection {
-        padding: 40px 20px;
+.newsletter h3 {
+    color: #f28b3d;
+    font-size: 12px;
 }
 
-    .collection-card {
-        width: 100%;
-        max-width: 400px;
+.newsletter h2 {
+    font-family: Georgia, serif;
+    margin: 10px 0;
+}
+
+.newsletter p {
+    color: #888888;
+    margin-bottom: 15px;
+}
+
+.newsletter input {
+    padding: 12px;
+    border: 1px solid #dddddd;
+    width: 65%;
+}
+
+.newsletter button {
+    padding: 12px 20px;
+    background-color: #f28b3d;
+    color: white;
+}
+
+/* 9. FOOTER */
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 5%;
+    border-top: 1px solid #eeeeee;
+    color: #888888;
+    font-size: 11px;
+}
+
+footer div {
+    display: flex;
+    gap: 20px;
+}
+
+footer a:hover {
+    color: #f28b3d;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+
+    header {
+        flex-wrap: wrap;
+        gap: 20px;
     }
-    
+
+    nav {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .hero,
+    .crafted,
+    .product-section,
+    .studio {
+        flex-direction: column;
+    }
+
+    .hero-text,
+    .hero-image,
+    .crafted-text,
+    .features,
+    .product-image,
+    .product-card,
+    .visit-studio,
+    .newsletter {
+        width: 100%;
+    }
+
+    .collections,
+    .journal {
+        grid-template-columns: 1fr;
+    }
+
+    .stats {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .testimonial {
+        width: 100%;
+    }
+
+    .features {
+        flex-wrap: wrap;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+
+    #home h1 {
+        font-size: 23px;
+    }
+
+    nav {
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 10px;
+    }
+
+    .features {
+        flex-direction: column;
+    }
+
+    .newsletter input {
+        width: 60%;
+    }
 }

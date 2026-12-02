@@ -1,190 +1,288 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Citra & Co.</title>
-
-    <link rel="stylesheet"
-  href="style.css">  
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <!--Header-->
-    <header>
 
+    <!-- 1. HEADER AND NAVIGATION -->
+    <header>
         <div class="logo">
-            citra & co.
+            <h2>C&</h2>
+            <p>CITRA & CO.</p>
         </div>
 
-        <!--Navigation-->
         <nav>
-            <a href="#home"></a>
-            <a href="#collections">collections</a>
-            <a href="#journal">About</a>
+            <a href="#home">Home</a>
+            <a href="#shop">Shop</a>
+            <a href="#collections">Collections</a>
+            <a href="#journal">Journal</a>
+            <a href="#studio">Studio</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
         </nav>
+
+        <div class="header-right">
+            <a href="#">Sign In</a>
+            <button>Bag (02)</button>
+        </div>
     </header>
 
-    <!--Page tittle-->
-    <section id="home" class="hero">
-
-        <p class="subtitle">
-            BEAUTY IN EVERYDAY RITUALS
-        </p>
-
-        <h1>Find your Natural Beauty</h1>
-
-        <p class="description">
-            Discover simple and beautiful moments in your everyday life.
-        </p>
-
-        <a href="#collections"
-     class="shop button">
-    </a>
-    
+    <!-- PAGE TITLE -->
+    <section id="home">
+        <h1>
+            SUNLIT OBJECTS & ELEMENTS
+            <br>
+            <span>FOR CALM HOMES</span>
+        </h1>
     </section>
+
+    <!-- 2. HERO SECTION -->
+    <section id="shop" class="hero">
+
+        <div class="hero-text">
+            <p>Handmade ceramics, dried botanicals and warm citrus tones.</p>
+
+            <h4>NEW SEASON - AUTUMN EDIT 2026</h4>
+
+            <h2>OUR SIGNATURE COLLECTION</h2>
+
+            <p>Each vessel is thrown by hand in small batches, glazed in soft mineral whites and peach clay.</p>
+
+            <button>SHOP NOW</button>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1578500494198-246f612d3b3d"
+                 alt="Ceramic vase">
+        </div>
+
+    </section>
+
+    <!-- 3. STATS AND TESTIMONIAL -->
+    <section class="stats">
+
+        <div>
+            <h2>12k+</h2>
+            <p>HAPPY HOMES</p>
+        </div>
+
+        <div>
+            <h2>340</h2>
+            <p>HANDMADE PIECES</p>
+        </div>
+
+        <div class="testimonial">
+            <p>
+                "The peach vase changed the whole mood of our
+                living room. It feels like golden hour all day long."
+            </p>
+            <h4>AMARA L., COLOMBO</h4>
+        </div>
+
+    </section>
+
+    <!-- 4. COLLECTIONS -->
+    <section id="collections" class="collections">
+
+        <div class="collection-image">
+            <img src="https://images.unsplash.com/photo-1603006905003-be475563bc59"
+                 alt="Home decoration">
+        </div>
+
+        <div class="small-rituals">
+            <h3>SMALL RITUALS</h3>
+            <h2>Little Things, Lovely Moments</h2>
+            <p>Tableware, candles and trusted objects for slow mornings.</p>
+
+            <div class="products">
+                <p>CUP</p>
+                <p>DISH</p>
+                <p>CANDLE</p>
+            </div>
+        </div>
+
+        <div class="fresh-picks">
+            <h3>FRESH PICKS</h3>
+            <img src="https://images.unsplash.com/photo-1547514701-42782101795e"
+                 alt="Fresh oranges">
+        </div>
+
+    </section>
+
+    <!-- 5. CRAFTED SLOWLY -->
+    <section class="crafted">
+
+        <div class="crafted-text">
+            <h2>CRAFTED SLOWLY, DELIVERED WARMLY</h2>
+            <p>
+                Every order is wrapped in recycled paper and dried
+                orange peel - a small, fragrant hello from our studio.
+            </p>
+        </div>
+
+        <div class="features">
+
+            <div class="feature">
+                <h3>FREE SHIPPING</h3>
+                <h2>$0</h2>
+                <p>Orders over $50</p>
+            </div>
+
+            <div class="feature">
+                <h3>HANDMADE</h3>
+                <h2>100%</h2>
+                <p>Small-batch ceramics</p>
+            </div>
+
+            <div class="feature">
+                <h3>EASY RETURNS</h3>
+                <h2>30d</h2>
+                <p>No questions asked</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- 6. PRODUCT CARD -->
+    <section class="product-section">
+
+        <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61"
+                 alt="Ceramic products">
+        </div>
+
+        <div class="product-card">
+
+            <h4>STUDIO PICK</h4>
+
+            <h2>AMBER BUD VASE</h2>
+
+            <p>★★★★★ 4.9</p>
+
+            <img src="https://images.unsplash.com/photo-1578500494198-246f612d3b3d"
+                 alt="Amber bud vase">
+
+            <p>
+                Hand-glazed stoneware.
+                Perfect for a single stem or dried grass.
+            </p>
+
+            <button>DETAILS</button>
+            <button>ADD - $48</button>
+
+        </div>
+
+    </section>
+
+    <!-- 7. JOURNAL AND SHOP THE LOOK -->
+    <section id="journal" class="journal">
+
+        <div class="journal-left">
+            <h2>DESIGNING FOR STILLNESS</h2>
+
+            <p>
+                Our journal explores the small details that make
+                a home feel restful.
+            </p>
+
+            <a href="#">READ THE JOURNAL</a>
+            <a href="#">STYLING GUIDE</a>
+        </div>
+
+        <div class="journal-middle">
+            <h4>JOURNAL - 08 MIN</h4>
+
+            <h2>FIVE WAYS TO STYLE CITRUS TONES</h2>
+
+            <p>
+                Warm oranges pair beautifully with creamy whites
+                and soft greys.
+            </p>
+
+            <h3>INSIDE</h3>
+
+            <ul>
+                <li>Choosing a focal piece</li>
+                <li>Layering texture with dried stems</li>
+                <li>Balancing warm and cool</li>
+            </ul>
+        </div>
+
+        <div class="shop-look">
+            <h3>SHOP THE LOOK</h3>
+
+            <h4>MORNING SET</h4>
+
+            <img src="https://images.unsplash.com/photo-1547514701-42782101795e"
+                 alt="Morning citrus set">
+
+            <p>$32</p>
+        </div>
+
+    </section>
+
+    <!-- 8. VISIT STUDIO AND NEWSLETTER -->
+    <section id="studio" class="studio">
+
+        <div class="visit-studio">
+            <h2>VISIT OUR STUDIO</h2>
+
+            <p>OPEN THU - SUN : 10 AM - 6 PM</p>
+
+            <p>
+                Come by for tea, browse seconds at studio prices,
+                or book a private pottery session for two.
+            </p>
+
+            <button>BOOK A VISIT</button>
+        </div>
+
+        <div id="contact" class="newsletter">
+
+            <h3>THE CITRA LETTER</h3>
+
+            <h2>SEASONAL NOTES, ONCE A MONTH</h2>
+
+            <p>
+                New collections, studio stories and 10% off
+                your first order.
+            </p>
+
+            <form>
+                <label for="email">Your email:</label>
+
+                <input type="email"
+                       id="email"
+                       name="email"
+                       placeholder="Your email"
+                       required>
+
+                <button type="submit">JOIN</button>
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- 9. FOOTER -->
+    <footer>
+
+        <p>© 2026 CITRA & CO. - MADE SLOWLY WITH WARMTH</p>
+
+        <div>
+            <a href="#">INSTAGRAM</a>
+            <a href="#">PINTEREST</a>
+            <a href="#">PRIVACY</a>
+        </div>
+
+    </footer>
+
 </body>
 </html>
-
-<!---stats section-->
-
-<section class="stats">
-
-    <div class="stat-item">
-        <h2>100+</h2>
-        <p>Natural Ingredients</p>
-    </div>
-
-    <div class="stat-item">
-        <h2>500+</h2>
-        <p>Happy Customers</p>
-
-    </div>
-
-    <div class="stat-item">
-        <h2>20+</h2>
-        <p>Beauty Products</p>
-    </div>
-
-    <div class="stat-item">
-        <h2>5</h2>
-        <p>Customer Rating</p>
-    </div>
-</section>
-
-<!--Testimoial Section-->
-
-<section class="testimonial">
-
-    <p class="quote">
-        "simple beauty products that make
-        my everyday routine specil"
-    </p>
-
-    <h3>-Happy Customer</h3>
-
-</section>
-
-
-<!--Collections Section-->
-
-<section class="collections"
-id="collections">
-
-<h2> Our Collections</h2>
-
-<p class="collection-intro">
-    Discover oue beautiful everyday essentials.
-</p>
-
-<div class="collection-container">
-
-    <!--card 1 -->
-    <div  class="collection-card">
-
-        <img src="images/
-        collection1 .jpg"  alt="Skincare
-        collection">
-
-                   <h3>Skincare</h3>
-
-                   <p>
-                    Gentle skincare 
-                    essentials
-                                for your everyday 
-                   routine.
-                         
-                   </p>
-
-                   <a href="#">Explore More</a>
-
-                </div>
-                
-                <!--card 2 -->
-                <div class="collection-card">
-
-                    <img src="images/ collection2.jpg"
-                         alt="Beauty collections">
-
-                         <h3>Beauty</h3>
-
-                         <p>
-                            Simple beauty products for natural everyday beauty.
-                         </p>
-
-                         
-                         <a href="#">Explore More</a>
-
-                         </div>
-
-                         <!--Card 3-->
-                         <div class="collection-card">
-
-                            img src="images/collection3.jpg" alt="Lifestyle collection"
-
-                            <h3>Lifestyle</h3>
-
-                            <p>
-                                Beautifulessentials for peseful daily moments.
-                            </p>
-
-                            <a hrfef="#">Explore More</a>
-
-                         </div>
-
-                    </div>
-                    
-                 </section>
-
-
-                 <section id="shop"
-              class="setion
-              studio-pick-section">
-                 <div class="container">
-                    <div class="section-header">
-                        <span
-             class="eyebrow">Studio pick</span>
-                     <h2>Featured Daily
-             Essential</h2>           
-                              
-                 </div>
-
-                 <article
-             class="product-card">
-                     <div
-             class="product-image-box">
-                      <img
-                        src="https://images
-             .unsplach.com/photo-1608571423902               
-             
-               
-                 
-                 
-                         
-                    
-
-                         
-                        
-
-                    
-                </div>
